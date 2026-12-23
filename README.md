@@ -2,6 +2,11 @@
 
 Interactive Bangla quiz web application with real-time answer validation, category-based questions, and score tracking.
 
+
+## Preview
+
+![BanglaQuizMaster Preview](./docs/preview.png)
+
 ## Features
 
 - Bangla language quiz interface
